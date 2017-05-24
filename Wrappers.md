@@ -2,269 +2,309 @@
 
 A complete list of which variable or method call in this library wraps the method calls from the original library.
 
-| Original method | Wrapper  | 
-|---|---|
-| AbstractDrawerItem.withEnabled<br/>AbstractDrawerItem.isEnabled | var enabled <br/> (AbstractDrawerItemKt) |
-| AbstractDrawerItem.withIdentifier<br/>AbstractDrawerItem.getIdentifier | var identifier <br/> (AbstractDrawerItemKt) |
-| AbstractDrawerItem.withIsExpanded<br/>AbstractDrawerItem.isExpanded | var isExpanded <br/> (AbstractDrawerItemKt) |
-| AbstractDrawerItem.withPostOnBindViewListener | fun onBindView <br/> (AbstractDrawerItemKt) |
-| AbstractDrawerItem.withOnDrawerItemClickListener | fun onClick <br/> (AbstractDrawerItemKt) |
-| AbstractDrawerItem.withOnDrawerItemClickListener | fun onClick <br/> (AbstractDrawerItemKt) |
-| AbstractDrawerItem.withSelectable<br/>AbstractDrawerItem.isSelectable | var selectable <br/> (AbstractDrawerItemKt) |
-| AbstractDrawerItem.withSetSelected<br/>AbstractDrawerItem.isSelected | var selected <br/> (AbstractDrawerItemKt) |
-| AbstractDrawerItem.withSelectedBackgroundAnimated<br/>AbstractDrawerItem.isSelectedBackgroundAnimated | var selectedBackgroundAnimated <br/> (AbstractDrawerItemKt) |
-| AbstractDrawerItem.withSetSelected<br/>AbstractDrawerItem.isSelected | var setSelected <br/> (AbstractDrawerItemKt) |
-| AbstractDrawerItem.withTag<br/>AbstractDrawerItem.getTag | var tag <br/> (AbstractDrawerItemKt) |
-| AbstractSwitchableDrawerItem.withCheckable | var checkable <br/> (AbstractSwitchableDrawerItemKt) |
-| AbstractSwitchableDrawerItem.withChecked<br/>AbstractSwitchableDrawerItem.isChecked | var checked <br/> (AbstractSwitchableDrawerItemKt) |
-| AbstractSwitchableDrawerItem.withOnCheckedChangeListener | fun onCheckedChange <br/> (AbstractSwitchableDrawerItemKt) |
-| AbstractSwitchableDrawerItem.withOnCheckedChangeListener | fun onSwitchChanged <br/> (AbstractSwitchableDrawerItemKt) |
-| AbstractSwitchableDrawerItem.withOnCheckedChangeListener | fun onToggled <br/> (AbstractSwitchableDrawerItemKt) |
-| AbstractSwitchableDrawerItem.withSwitchEnabled<br/>AbstractSwitchableDrawerItem.isSwitchEnabled | var switchEnabled <br/> (AbstractSwitchableDrawerItemKt) |
-| AbstractToggleableDrawerItem.withChecked<br/>AbstractToggleableDrawerItem.isChecked | var checked <br/> (AbstractToggleableDrawerItemKt) |
-| AbstractToggleableDrawerItem.withOnCheckedChangeListener | fun onCheckedChange <br/> (AbstractToggleableDrawerItemKt) |
-| AbstractToggleableDrawerItem.withOnCheckedChangeListener | fun onToggleChanged <br/> (AbstractToggleableDrawerItemKt) |
-| AbstractToggleableDrawerItem.withOnCheckedChangeListener | fun onToggled <br/> (AbstractToggleableDrawerItemKt) |
-| AbstractToggleableDrawerItem.withToggleEnabled<br/>AbstractToggleableDrawerItem.isToggleEnabled | var toggleEnabled <br/> (AbstractToggleableDrawerItemKt) |
-| AccountHeaderBuilder.withAlternativeProfileHeaderSwitching | var alternativeSwitching <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withHeaderBackground | var background <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withHeaderBackground | var backgroundDrawable <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withHeaderBackground | var backgroundRes <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withHeaderBackgroundScaleType | var backgroundScaleType <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withCloseDrawerOnProfileListClick | var closeDrawerOnProfileListClick <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withResetDrawerOnProfileListClick | var closeListAfterSelection <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withCloseDrawerOnProfileListClick | var closeOnClick <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withCompactStyle | var compactStyle <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withCurrentProfileHiddenInList | var currentHidden <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withCurrentProfileHiddenInList | var currentProfileHiddenInList <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withAccountHeader | var customView <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withAccountHeader | var customViewRes <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withOnProfileClickDrawerCloseDelay | var delayOnDrawerClose <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withDividerBelowHeader | var dividerBelow <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withDrawer | var drawer <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withEmailTypeface | var emailTypeface <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withHeightDp | var heightDp <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withHeightPx | var heightPx <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withHeightRes | var heightRes <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withNameTypeface | var nameTypeface <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withOnAccountHeaderItemLongClickListener | fun onItemLongClick <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withOnlyMainProfileImageVisible | var onlyMainProfileImageVisible <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withOnlySmallProfileImagesVisible | var onlySmallProfileImagesVisible <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withOnAccountHeaderListener | fun onProfileChanged <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withOnAccountHeaderProfileImageListener | fun onProfileImageClick <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withOnAccountHeaderProfileImageListener | fun onProfileImageLongClick <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withOnAccountHeaderSelectionViewClickListener | fun onSelectionViewClick <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withPaddingBelowHeader | var paddingBelow <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withProfileImagesClickable | var profileImagesClickable <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withProfileImagesVisible | var profileImagesVisible <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withResetDrawerOnProfileListClick | var resetDrawerOnProfileListClick <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withSavedInstance | var savedInstance <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withSelectionFirstLine | var selectionFirstLine <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withSelectionFirstLineShown | var selectionFirstLineShown <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withSelectionListEnabled | var selectionListEnabled <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withSelectionListEnabledForSingleProfile | var selectionListEnabledForSingleProfile <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withSelectionSecondLine | var selectionSecondLine <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withSelectionSecondLineShown | var selectionSecondLineShown <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withTextColor | var textColor <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withTextColorRes | var textColorRes <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withThreeSmallProfileImages | var threeSmallProfileImages <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withTranslucentStatusBar | var translucentStatusBar <br/> (AccountHeaderBuilderKt) |
-| AccountHeaderBuilder.withTypeface | var typeface <br/> (AccountHeaderBuilderKt) |
-| BadgeStyle.withBadgeBackground | var backgroundDrawable <br/> (BadgeKt) |
-| BadgeStyle.withColor | var color <br/> (BadgeKt) |
-| BadgeStyle.withColorPressed | var colorPressed <br/> (BadgeKt) |
-| BadgeStyle.withColorPressedRes | var colorPressedRes <br/> (BadgeKt) |
-| BadgeStyle.withColor | var colorRes <br/> (BadgeKt) |
-| BadgeStyle.withCornersDp | var cornersDp <br/> (BadgeKt) |
-| BadgeStyle.withCorners | var cornersPx <br/> (BadgeKt) |
-| BadgeStyle.withCorners | var cornersRes <br/> (BadgeKt) |
-| BadgeStyle.withGradientDrawable | var gradientDrawableRes <br/> (BadgeKt) |
-| BadgeStyle.withMinWidth | var minWidthDp <br/> (BadgeKt) |
-| BadgeStyle.withMinWidth | var minWidthPx <br/> (BadgeKt) |
-| BadgeStyle.withMinWidth | var minWidthRes <br/> (BadgeKt) |
-| BadgeStyle.withPadding | var paddingDp <br/> (BadgeKt) |
-| BadgeStyle.withPaddingLeftRightDp | var paddingHorizontalDp <br/> (BadgeKt) |
-| BadgeStyle.withPaddingLeftRightPx | var paddingHorizontalPx <br/> (BadgeKt) |
-| BadgeStyle.withPaddingLeftRightRes | var paddingHorizontalRes <br/> (BadgeKt) |
-| BadgeStyle.withPaddingLeftRightDp | var paddingLeftRightDp <br/> (BadgeKt) |
-| BadgeStyle.withPaddingLeftRightPx | var paddingLeftRightPx <br/> (BadgeKt) |
-| BadgeStyle.withPadding | var paddingPx <br/> (BadgeKt) |
-| BadgeStyle.withPadding | var paddingRes <br/> (BadgeKt) |
-| BadgeStyle.withPaddingTopBottomDp | var paddingTopBottomDp <br/> (BadgeKt) |
-| BadgeStyle.withPaddingTopBottomPx | var paddingTopBottomPx <br/> (BadgeKt) |
-| BadgeStyle.withPaddingTopBottomDp | var paddingVerticalDp <br/> (BadgeKt) |
-| BadgeStyle.withPaddingTopBottomPx | var paddingVerticalPx <br/> (BadgeKt) |
-| BadgeStyle.withPaddingTopBottomRes | var paddingVerticalRes <br/> (BadgeKt) |
-| Badgeable.withBadge | var text <br/> (BadgeKt) |
-| BadgeStyle.withTextColor | var textColor <br/> (BadgeKt) |
-| BadgeStyle.withTextColorRes | var textColorRes <br/> (BadgeKt) |
-| Badgeable.withBadge | var textRes <br/> (BadgeKt) |
-| Badgeable.withBadge | var badgeHolder <br/> (BadgeableKt) |
-| Badgeable.withBadge | var badgeRes <br/> (BadgeableKt) |
-| ColorfulBadgeable.withBadgeStyle | var badgeStyle <br/> (BadgeableKt) |
-| BaseDescribeableDrawerItem.withDescription | var description <br/> (BaseDescribeableDrawerItemKt) |
-| BaseDescribeableDrawerItem.withDescription | var descriptionRes <br/> (BaseDescribeableDrawerItemKt) |
-| BaseDescribeableDrawerItem.withDescriptionTextColor | var descriptionTextColor <br/> (BaseDescribeableDrawerItemKt) |
-| BaseDescribeableDrawerItem.withDescriptionTextColorRes | var descriptionTextColorRes <br/> (BaseDescribeableDrawerItemKt) |
-| BaseDrawerItem.withDisabledIconColor | var disabledIconColor <br/> (BaseDrawerItemKt) |
-| BaseDrawerItem.withDisabledIconColorRes | var disabledIconColorRes <br/> (BaseDrawerItemKt) |
-| BaseDrawerItem.withDisabledTextColor | var disabledTextColor <br/> (BaseDrawerItemKt) |
-| BaseDrawerItem.withDisabledTextColorRes | var disabledTextColorRes <br/> (BaseDrawerItemKt) |
-| BaseDrawerItem.withIcon | var icon <br/> (BaseDrawerItemKt) |
-| BaseDrawerItem.withIconColor | var iconColor <br/> (BaseDrawerItemKt) |
-| BaseDrawerItem.withIconColorRes | var iconColorRes <br/> (BaseDrawerItemKt) |
-| BaseDrawerItem.withIcon | var iconDrawable <br/> (BaseDrawerItemKt) |
-| BaseDrawerItem.withIcon | var iconRes <br/> (BaseDrawerItemKt) |
-| BaseDrawerItem.withIconTintingEnabled<br/>BaseDrawerItem.isIconTinted | var iconTintingEnabled <br/> (BaseDrawerItemKt) |
-| BaseDrawerItem.withIcon | var iicon <br/> (BaseDrawerItemKt) |
-| BaseDrawerItem.withLevel<br/>BaseDrawerItem.getLevel | var level <br/> (BaseDrawerItemKt) |
-| BaseDrawerItem.withName | var name <br/> (BaseDrawerItemKt) |
-| BaseDrawerItem.withName | var nameRes <br/> (BaseDrawerItemKt) |
-| BaseDrawerItem.withSelectedColor | var selectedColor <br/> (BaseDrawerItemKt) |
-| BaseDrawerItem.withSelectedColorRes | var selectedColorRes <br/> (BaseDrawerItemKt) |
-| BaseDrawerItem.withSelectedIcon | var selectedIcon <br/> (BaseDrawerItemKt) |
-| BaseDrawerItem.withSelectedIconColor | var selectedIconColor <br/> (BaseDrawerItemKt) |
-| BaseDrawerItem.withSelectedIconColorRes | var selectedIconColorRes <br/> (BaseDrawerItemKt) |
-| BaseDrawerItem.withSelectedIcon | var selectedIconDrawable <br/> (BaseDrawerItemKt) |
-| BaseDrawerItem.withSelectedIcon | var selectedIconRes <br/> (BaseDrawerItemKt) |
-| BaseDrawerItem.withSelectedTextColor | var selectedTextColor <br/> (BaseDrawerItemKt) |
-| BaseDrawerItem.withSelectedTextColorRes | var selectedTextColorRes <br/> (BaseDrawerItemKt) |
-| BaseDrawerItem.withTextColor | var textColor <br/> (BaseDrawerItemKt) |
-| BaseDrawerItem.withTextColorRes | var textColorRes <br/> (BaseDrawerItemKt) |
-| BaseDrawerItem.withTypeface | var typeface <br/> (BaseDrawerItemKt) |
-| DrawerBuilder.buildView | var buildViewOnly <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withActionBarDrawerToggle | var actionBarDrawerToggle <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withActionBarDrawerToggleAnimated | var actionBarDrawerToggleAnimated <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withActionBarDrawerToggle | var actionBarDrawerToggleEnabled <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withAdapter | var adapter <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withAdapterWrapper | var adapterWrapper <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withCloseOnClick | var closeOnClick <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withCustomView | var customView <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withCustomView | var customViewRes <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withDelayDrawerClickEvent | var delayDrawerClickEvent <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withDelayOnDrawerClose | var delayOnDrawerClose <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withDisplayBelowStatusBar | var displayBelowStatusBar <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withDrawerGravity | var drawerGravity <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withDrawerLayout | var drawerLayout <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withDrawerLayout | var drawerLayoutRes <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withDrawerWidthDp | var drawerWidthDp <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withDrawerWidthPx | var drawerWidthPx <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withDrawerWidthRes | var drawerWidthRes <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withFireOnInitialOnClick | var fireOnInitialOnClick <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withFooterClickable | var footerClickable <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withFooterDivider | var footerDivider <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withFooter | var footerView <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withFooter | var footerViewRes <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withFullscreen | var fullscreen <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withGenerateMiniDrawer | var generateMiniDrawer <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withDrawerGravity | var gravity <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withHasStableIds | var hasStableIds <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withHeaderDivider | var headerDivider <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withHeaderHeight | var headerHeight <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withHeaderHeight | var headerHeightDp <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withHeaderHeight | var headerHeightPx <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withHeaderHeight | var headerHeightRes <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withHeaderPadding | var headerPadding <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withHeader | var headerView <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withHeader | var headerViewRes <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withInnerShadow | var innerShadow <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withItemAnimator | var itemAnimator <br/> (DrawerBuilderKt) |
-| DrawerBuilder.inflateMenu | var menuItemsRes <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withMultiSelect | var multiSelect <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withOnDrawerListener | fun onClosed <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withOnDrawerItemClickListener | fun onItemClick <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withOnDrawerItemClickListener | fun onItemClick <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withOnDrawerItemLongClickListener | fun onItemLongClick <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withOnDrawerItemLongClickListener | fun onItemLongClick <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withOnDrawerNavigationListener | fun onNavigation <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withOnDrawerListener | fun onOpened <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withOnDrawerListener | fun onSlide <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withPositionBasedStateManagement | var positionBasedStateManagement <br/> (DrawerBuilderKt) |
-| DrawerBuilder.append | var primaryDrawer <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withRecyclerView | var recyclerView <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withRootView | var rootView <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withRootView | var rootViewRes <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withSavedInstance | var savedInstance <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withScrollToTopAfterClick | var scrollToTopAfterClick <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withSelectedItem | var selectedItem <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withSelectedItemByPosition | var selectedItemByPosition <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withShowDrawerOnFirstLaunch | var showDrawerOnFirstLaunch <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withShowDrawerUntilDraggedOpened | var showDrawerUntilDraggedOpened <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withShowDrawerOnFirstLaunch | var showOnFirstLaunch <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withShowDrawerUntilDraggedOpened | var showUntilDraggedOpened <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withSliderBackgroundDrawableRes | var sliderBackground <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withSliderBackgroundColor | var sliderBackgroundColor <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withSliderBackgroundColorRes | var sliderBackgroundColorRes <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withSliderBackgroundDrawable | var sliderBackgroundDrawable <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withSliderBackgroundDrawableRes | var sliderBackgroundRes <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withStickyFooter | var stickyFooter <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withStickyFooterDivider | var stickyFooterDivider <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withStickyFooter | var stickyFooterRes <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withStickyFooterShadow | var stickyFooterShadow <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withStickyHeader | var stickyHeader <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withStickyHeader | var stickyHeaderRes <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withStickyHeaderShadow | var stickyHeaderShadow <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withTranslucentNavigationBar | var supportTranslucentNavBar <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withSystemUIHidden | var systemUIHidden <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withToolbar | var toolbar <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withTranslucentNavigationBarProgrammatically | var translucentNavBar <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withTranslucentNavigationBar | var translucentNavigationBar <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withTranslucentNavigationBarProgrammatically | var translucentNavigationBarProgrammatically <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withTranslucentStatusBar | var translucentStatusBar <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withDrawerWidthDp | var widthDp <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withDrawerWidthPx | var widthPx <br/> (DrawerBuilderKt) |
-| DrawerBuilder.withDrawerWidthRes | var widthRes <br/> (DrawerBuilderKt) |
-| ExpandableDrawerItem.withArrowColor | var arrowColor <br/> (ExpandableDrawerItemKt) |
-| ExpandableDrawerItem.withArrowColorRes | var arrowColorRes <br/> (ExpandableDrawerItemKt) |
-| ExpandableDrawerItem.withArrowRotationAngleStart<br/>ExpandableDrawerItem.withArrowRotationAngleEnd | var arrowRotationAngle <br/> (ExpandableDrawerItemKt) |
-| ExpandableDrawerItem.withArrowRotationAngleEnd | var arrowRotationAngleEnd <br/> (ExpandableDrawerItemKt) |
-| ExpandableDrawerItem.withArrowRotationAngleStart | var arrowRotationAngleStart <br/> (ExpandableDrawerItemKt) |
-| ProfileDrawerItem.withDisabledTextColor | var disabledTextColor <br/> (ProfileDrawerItemKt) |
-| ProfileDrawerItem.withDisabledTextColorRes | var disabledTextColorRes <br/> (ProfileDrawerItemKt) |
-| ProfileDrawerItem.withEmail | var email <br/> (ProfileDrawerItemKt) |
-| ProfileDrawerItem.withEmail | var emailRes <br/> (ProfileDrawerItemKt) |
-| ProfileDrawerItem.withIcon | var icon <br/> (ProfileDrawerItemKt) |
-| ProfileDrawerItem.withIcon | var iconBitmap <br/> (ProfileDrawerItemKt) |
-| ProfileDrawerItem.withIcon | var iconDrawable <br/> (ProfileDrawerItemKt) |
-| ProfileDrawerItem.withIcon | var iconRes <br/> (ProfileDrawerItemKt) |
-| ProfileDrawerItem.withIcon | var iconUri <br/> (ProfileDrawerItemKt) |
-| ProfileDrawerItem.withIcon | var iconUrl <br/> (ProfileDrawerItemKt) |
-| ProfileDrawerItem.withIcon | var iicon <br/> (ProfileDrawerItemKt) |
-| ProfileDrawerItem.withName | var name <br/> (ProfileDrawerItemKt) |
-| ProfileDrawerItem.withName | var nameRes <br/> (ProfileDrawerItemKt) |
-| ProfileDrawerItem.withNameShown<br/>ProfileDrawerItem.isNameShown | var nameShown <br/> (ProfileDrawerItemKt) |
-| ProfileDrawerItem.withSelectedColor | var selectedColor <br/> (ProfileDrawerItemKt) |
-| ProfileDrawerItem.withSelectedColorRes | var selectedColorRes <br/> (ProfileDrawerItemKt) |
-| ProfileDrawerItem.withSelectedTextColor | var selectedTextColor <br/> (ProfileDrawerItemKt) |
-| ProfileDrawerItem.withSelectedTextColorRes | var selectedTextColorRes <br/> (ProfileDrawerItemKt) |
-| ProfileDrawerItem.withTextColor | var textColor <br/> (ProfileDrawerItemKt) |
-| ProfileDrawerItem.withTextColorRes | var textColorRes <br/> (ProfileDrawerItemKt) |
-| ProfileDrawerItem.withTypeface | var typeface <br/> (ProfileDrawerItemKt) |
-| ProfileSettingDrawerItem.withDescription | var description <br/> (ProfileSettingDrawerItemKt) |
-| ProfileSettingDrawerItem.withDescription | var descriptionRes <br/> (ProfileSettingDrawerItemKt) |
-| ProfileSettingDrawerItem.withDescriptionTextColor | var descriptionTextColor <br/> (ProfileSettingDrawerItemKt) |
-| ProfileSettingDrawerItem.withDescriptionTextColor | var descriptionTextColorRes <br/> (ProfileSettingDrawerItemKt) |
-| ProfileSettingDrawerItem.withEmail | var email <br/> (ProfileSettingDrawerItemKt) |
-| ProfileSettingDrawerItem.withIcon | var icon <br/> (ProfileSettingDrawerItemKt) |
-| ProfileSettingDrawerItem.withIcon | var iconBitmap <br/> (ProfileSettingDrawerItemKt) |
-| ProfileSettingDrawerItem.withIconColor | var iconColor <br/> (ProfileSettingDrawerItemKt) |
-| ProfileSettingDrawerItem.withIconColor | var iconColorRes <br/> (ProfileSettingDrawerItemKt) |
-| ProfileSettingDrawerItem.withIcon | var iconDrawable <br/> (ProfileSettingDrawerItemKt) |
-| ProfileSettingDrawerItem.withIcon | var iconRes <br/> (ProfileSettingDrawerItemKt) |
-| ProfileSettingDrawerItem.withIcon | var iconUri <br/> (ProfileSettingDrawerItemKt) |
-| ProfileSettingDrawerItem.withIcon | var iconUrl <br/> (ProfileSettingDrawerItemKt) |
-| ProfileSettingDrawerItem.withIcon | var iicon <br/> (ProfileSettingDrawerItemKt) |
-| ProfileSettingDrawerItem.withIconTinted<br/>ProfileSettingDrawerItem.isIconTinted | var iconTinted <br/> (ProfileSettingDrawerItemKt) |
-| ProfileSettingDrawerItem.withName | var name <br/> (ProfileSettingDrawerItemKt) |
-| ProfileSettingDrawerItem.withName | var nameRes <br/> (ProfileSettingDrawerItemKt) |
-| ProfileSettingDrawerItem.withSelectedColor | var selectedColor <br/> (ProfileSettingDrawerItemKt) |
-| ProfileSettingDrawerItem.withSelectedColorRes | var selectedColorRes <br/> (ProfileSettingDrawerItemKt) |
-| ProfileSettingDrawerItem.withTextColor | var textColor <br/> (ProfileSettingDrawerItemKt) |
-| ProfileSettingDrawerItem.withTextColorRes | var textColorRes <br/> (ProfileSettingDrawerItemKt) |
-| ProfileSettingDrawerItem.withTypeface | var typeface <br/> (ProfileSettingDrawerItemKt) |
-| SectionDrawerItem.withDivider<br/>SectionDrawerItem.hasDivider | var divider <br/> (SectionDrawerItemKt) |
-| SectionDrawerItem.withName | var name <br/> (SectionDrawerItemKt) |
-| SectionDrawerItem.withName | var nameRes <br/> (SectionDrawerItemKt) |
-| SectionDrawerItem.withTextColor | var textColor <br/> (SectionDrawerItemKt) |
-| SectionDrawerItem.withTextColorRes | var textColorRes <br/> (SectionDrawerItemKt) |
-| SectionDrawerItem.withTypeface | var typeface <br/> (SectionDrawerItemKt) |
+### AbstractDrawerItem
+| Original method | Wrapper |
+| --- | --- |
+| withEnabled<br/>isEnabled | var enabled (AbstractDrawerItemKt) |
+| withIdentifier<br/>getIdentifier | var identifier (AbstractDrawerItemKt) |
+| withIsExpanded<br/>isExpanded | var isExpanded (AbstractDrawerItemKt) |
+| withOnDrawerItemClickListener | fun onClick (AbstractDrawerItemKt) |
+| withOnDrawerItemClickListener | fun onClick (AbstractDrawerItemKt) |
+| withPostOnBindViewListener | fun onBindView (AbstractDrawerItemKt) |
+| withSelectable<br/>isSelectable | var selectable (AbstractDrawerItemKt) |
+| withSelectedBackgroundAnimated<br/>isSelectedBackgroundAnimated | var selectedBackgroundAnimated (AbstractDrawerItemKt) |
+| withSetSelected<br/>isSelected | var selected (AbstractDrawerItemKt) |
+| withSetSelected<br/>isSelected | var setSelected (AbstractDrawerItemKt) |
+| withTag<br/>getTag | var tag (AbstractDrawerItemKt) |
+### AbstractSwitchableDrawerItem
+| Original method | Wrapper |
+| --- | --- |
+| withCheckable | var checkable (AbstractSwitchableDrawerItemKt) |
+| withChecked<br/>isChecked | var checked (AbstractSwitchableDrawerItemKt) |
+| withOnCheckedChangeListener | fun onCheckedChange (AbstractSwitchableDrawerItemKt) |
+| withOnCheckedChangeListener | fun onSwitchChanged (AbstractSwitchableDrawerItemKt) |
+| withOnCheckedChangeListener | fun onToggled (AbstractSwitchableDrawerItemKt) |
+| withSwitchEnabled<br/>isSwitchEnabled | var switchEnabled (AbstractSwitchableDrawerItemKt) |
+### AbstractToggleableDrawerItem
+| Original method | Wrapper |
+| --- | --- |
+| withChecked<br/>isChecked | var checked (AbstractToggleableDrawerItemKt) |
+| withOnCheckedChangeListener | fun onCheckedChange (AbstractToggleableDrawerItemKt) |
+| withOnCheckedChangeListener | fun onToggleChanged (AbstractToggleableDrawerItemKt) |
+| withOnCheckedChangeListener | fun onToggled (AbstractToggleableDrawerItemKt) |
+| withToggleEnabled<br/>isToggleEnabled | var toggleEnabled (AbstractToggleableDrawerItemKt) |
+### AccountHeaderBuilder
+| Original method | Wrapper |
+| --- | --- |
+| withAccountHeader | var customView (AccountHeaderBuilderKt) |
+| withAccountHeader | var customViewRes (AccountHeaderBuilderKt) |
+| withAlternativeProfileHeaderSwitching | var alternativeSwitching (AccountHeaderBuilderKt) |
+| withCloseDrawerOnProfileListClick | var closeDrawerOnProfileListClick (AccountHeaderBuilderKt) |
+| withCloseDrawerOnProfileListClick | var closeOnClick (AccountHeaderBuilderKt) |
+| withCompactStyle | var compactStyle (AccountHeaderBuilderKt) |
+| withCurrentProfileHiddenInList | var currentHidden (AccountHeaderBuilderKt) |
+| withCurrentProfileHiddenInList | var currentProfileHiddenInList (AccountHeaderBuilderKt) |
+| withDividerBelowHeader | var dividerBelow (AccountHeaderBuilderKt) |
+| withDrawer | var drawer (AccountHeaderBuilderKt) |
+| withEmailTypeface | var emailTypeface (AccountHeaderBuilderKt) |
+| withHeaderBackground | var background (AccountHeaderBuilderKt) |
+| withHeaderBackground | var backgroundDrawable (AccountHeaderBuilderKt) |
+| withHeaderBackground | var backgroundRes (AccountHeaderBuilderKt) |
+| withHeaderBackgroundScaleType | var backgroundScaleType (AccountHeaderBuilderKt) |
+| withHeightDp | var heightDp (AccountHeaderBuilderKt) |
+| withHeightPx | var heightPx (AccountHeaderBuilderKt) |
+| withHeightRes | var heightRes (AccountHeaderBuilderKt) |
+| withNameTypeface | var nameTypeface (AccountHeaderBuilderKt) |
+| withOnAccountHeaderItemLongClickListener | fun onItemLongClick (AccountHeaderBuilderKt) |
+| withOnAccountHeaderListener | fun onProfileChanged (AccountHeaderBuilderKt) |
+| withOnAccountHeaderProfileImageListener | fun onProfileImageClick (AccountHeaderBuilderKt) |
+| withOnAccountHeaderProfileImageListener | fun onProfileImageLongClick (AccountHeaderBuilderKt) |
+| withOnAccountHeaderSelectionViewClickListener | fun onSelectionViewClick (AccountHeaderBuilderKt) |
+| withOnProfileClickDrawerCloseDelay | var delayOnDrawerClose (AccountHeaderBuilderKt) |
+| withOnlyMainProfileImageVisible | var onlyMainProfileImageVisible (AccountHeaderBuilderKt) |
+| withOnlySmallProfileImagesVisible | var onlySmallProfileImagesVisible (AccountHeaderBuilderKt) |
+| withPaddingBelowHeader | var paddingBelow (AccountHeaderBuilderKt) |
+| withProfileImagesClickable | var profileImagesClickable (AccountHeaderBuilderKt) |
+| withProfileImagesVisible | var profileImagesVisible (AccountHeaderBuilderKt) |
+| withResetDrawerOnProfileListClick | var closeListAfterSelection (AccountHeaderBuilderKt) |
+| withResetDrawerOnProfileListClick | var resetDrawerOnProfileListClick (AccountHeaderBuilderKt) |
+| withSavedInstance | var savedInstance (AccountHeaderBuilderKt) |
+| withSelectionFirstLine | var selectionFirstLine (AccountHeaderBuilderKt) |
+| withSelectionFirstLineShown | var selectionFirstLineShown (AccountHeaderBuilderKt) |
+| withSelectionListEnabled | var selectionListEnabled (AccountHeaderBuilderKt) |
+| withSelectionListEnabledForSingleProfile | var selectionListEnabledForSingleProfile (AccountHeaderBuilderKt) |
+| withSelectionSecondLine | var selectionSecondLine (AccountHeaderBuilderKt) |
+| withSelectionSecondLineShown | var selectionSecondLineShown (AccountHeaderBuilderKt) |
+| withTextColor | var textColor (AccountHeaderBuilderKt) |
+| withTextColorRes | var textColorRes (AccountHeaderBuilderKt) |
+| withThreeSmallProfileImages | var threeSmallProfileImages (AccountHeaderBuilderKt) |
+| withTranslucentStatusBar | var translucentStatusBar (AccountHeaderBuilderKt) |
+| withTypeface | var typeface (AccountHeaderBuilderKt) |
+### BadgeStyle
+| Original method | Wrapper |
+| --- | --- |
+| withBadgeBackground | var backgroundDrawable (BadgeKt) |
+| withColor | var color (BadgeKt) |
+| withColor | var colorRes (BadgeKt) |
+| withColorPressed | var colorPressed (BadgeKt) |
+| withColorPressedRes | var colorPressedRes (BadgeKt) |
+| withCorners | var cornersPx (BadgeKt) |
+| withCorners | var cornersRes (BadgeKt) |
+| withCornersDp | var cornersDp (BadgeKt) |
+| withGradientDrawable | var gradientDrawableRes (BadgeKt) |
+| withMinWidth | var minWidthDp (BadgeKt) |
+| withMinWidth | var minWidthPx (BadgeKt) |
+| withMinWidth | var minWidthRes (BadgeKt) |
+| withPadding | var paddingDp (BadgeKt) |
+| withPadding | var paddingPx (BadgeKt) |
+| withPadding | var paddingRes (BadgeKt) |
+| withPaddingLeftRightDp | var paddingHorizontalDp (BadgeKt) |
+| withPaddingLeftRightDp | var paddingLeftRightDp (BadgeKt) |
+| withPaddingLeftRightPx | var paddingHorizontalPx (BadgeKt) |
+| withPaddingLeftRightPx | var paddingLeftRightPx (BadgeKt) |
+| withPaddingLeftRightRes | var paddingHorizontalRes (BadgeKt) |
+| withPaddingTopBottomDp | var paddingTopBottomDp (BadgeKt) |
+| withPaddingTopBottomDp | var paddingVerticalDp (BadgeKt) |
+| withPaddingTopBottomPx | var paddingTopBottomPx (BadgeKt) |
+| withPaddingTopBottomPx | var paddingVerticalPx (BadgeKt) |
+| withPaddingTopBottomRes | var paddingVerticalRes (BadgeKt) |
+| withTextColor | var textColor (BadgeKt) |
+| withTextColorRes | var textColorRes (BadgeKt) |
+### Badgeable
+| Original method | Wrapper |
+| --- | --- |
+| withBadge | var badgeHolder (BadgeableKt) |
+| withBadge | var badgeRes (BadgeableKt) |
+| withBadge | var text (BadgeKt) |
+| withBadge | var textRes (BadgeKt) |
+### BaseDescribeableDrawerItem
+| Original method | Wrapper |
+| --- | --- |
+| withDescription | var description (BaseDescribeableDrawerItemKt) |
+| withDescription | var descriptionRes (BaseDescribeableDrawerItemKt) |
+| withDescriptionTextColor | var descriptionTextColor (BaseDescribeableDrawerItemKt) |
+| withDescriptionTextColorRes | var descriptionTextColorRes (BaseDescribeableDrawerItemKt) |
+### BaseDrawerItem
+| Original method | Wrapper |
+| --- | --- |
+| withDisabledIconColor | var disabledIconColor (BaseDrawerItemKt) |
+| withDisabledIconColorRes | var disabledIconColorRes (BaseDrawerItemKt) |
+| withDisabledTextColor | var disabledTextColor (BaseDrawerItemKt) |
+| withDisabledTextColorRes | var disabledTextColorRes (BaseDrawerItemKt) |
+| withIcon | var icon (BaseDrawerItemKt) |
+| withIcon | var iconDrawable (BaseDrawerItemKt) |
+| withIcon | var iconRes (BaseDrawerItemKt) |
+| withIcon | var iicon (BaseDrawerItemKt) |
+| withIconColor | var iconColor (BaseDrawerItemKt) |
+| withIconColorRes | var iconColorRes (BaseDrawerItemKt) |
+| withIconTintingEnabled<br/>isIconTinted | var iconTintingEnabled (BaseDrawerItemKt) |
+| withLevel<br/>getLevel | var level (BaseDrawerItemKt) |
+| withName | var name (BaseDrawerItemKt) |
+| withName | var nameRes (BaseDrawerItemKt) |
+| withSelectedColor | var selectedColor (BaseDrawerItemKt) |
+| withSelectedColorRes | var selectedColorRes (BaseDrawerItemKt) |
+| withSelectedIcon | var selectedIcon (BaseDrawerItemKt) |
+| withSelectedIcon | var selectedIconDrawable (BaseDrawerItemKt) |
+| withSelectedIcon | var selectedIconRes (BaseDrawerItemKt) |
+| withSelectedIconColor | var selectedIconColor (BaseDrawerItemKt) |
+| withSelectedIconColorRes | var selectedIconColorRes (BaseDrawerItemKt) |
+| withSelectedTextColor | var selectedTextColor (BaseDrawerItemKt) |
+| withSelectedTextColorRes | var selectedTextColorRes (BaseDrawerItemKt) |
+| withTextColor | var textColor (BaseDrawerItemKt) |
+| withTextColorRes | var textColorRes (BaseDrawerItemKt) |
+| withTypeface | var typeface (BaseDrawerItemKt) |
+### ColorfulBadgeable
+| Original method | Wrapper |
+| --- | --- |
+| withBadgeStyle | var badgeStyle (BadgeableKt) |
+### DrawerBuilder
+| Original method | Wrapper |
+| --- | --- |
+| append | var primaryDrawer (DrawerBuilderKt) |
+| buildView | var buildViewOnly (DrawerBuilderKt) |
+| inflateMenu | var menuItemsRes (DrawerBuilderKt) |
+| withActionBarDrawerToggle | var actionBarDrawerToggle (DrawerBuilderKt) |
+| withActionBarDrawerToggle | var actionBarDrawerToggleEnabled (DrawerBuilderKt) |
+| withActionBarDrawerToggleAnimated | var actionBarDrawerToggleAnimated (DrawerBuilderKt) |
+| withAdapter | var adapter (DrawerBuilderKt) |
+| withAdapterWrapper | var adapterWrapper (DrawerBuilderKt) |
+| withCloseOnClick | var closeOnClick (DrawerBuilderKt) |
+| withCustomView | var customView (DrawerBuilderKt) |
+| withCustomView | var customViewRes (DrawerBuilderKt) |
+| withDelayDrawerClickEvent | var delayDrawerClickEvent (DrawerBuilderKt) |
+| withDelayOnDrawerClose | var delayOnDrawerClose (DrawerBuilderKt) |
+| withDisplayBelowStatusBar | var displayBelowStatusBar (DrawerBuilderKt) |
+| withDrawerGravity | var drawerGravity (DrawerBuilderKt) |
+| withDrawerGravity | var gravity (DrawerBuilderKt) |
+| withDrawerLayout | var drawerLayout (DrawerBuilderKt) |
+| withDrawerLayout | var drawerLayoutRes (DrawerBuilderKt) |
+| withDrawerWidthDp | var drawerWidthDp (DrawerBuilderKt) |
+| withDrawerWidthDp | var widthDp (DrawerBuilderKt) |
+| withDrawerWidthPx | var drawerWidthPx (DrawerBuilderKt) |
+| withDrawerWidthPx | var widthPx (DrawerBuilderKt) |
+| withDrawerWidthRes | var drawerWidthRes (DrawerBuilderKt) |
+| withDrawerWidthRes | var widthRes (DrawerBuilderKt) |
+| withFireOnInitialOnClick | var fireOnInitialOnClick (DrawerBuilderKt) |
+| withFooter | var footerView (DrawerBuilderKt) |
+| withFooter | var footerViewRes (DrawerBuilderKt) |
+| withFooterClickable | var footerClickable (DrawerBuilderKt) |
+| withFooterDivider | var footerDivider (DrawerBuilderKt) |
+| withFullscreen | var fullscreen (DrawerBuilderKt) |
+| withGenerateMiniDrawer | var generateMiniDrawer (DrawerBuilderKt) |
+| withHasStableIds | var hasStableIds (DrawerBuilderKt) |
+| withHeader | var headerView (DrawerBuilderKt) |
+| withHeader | var headerViewRes (DrawerBuilderKt) |
+| withHeaderDivider | var headerDivider (DrawerBuilderKt) |
+| withHeaderHeight | var headerHeight (DrawerBuilderKt) |
+| withHeaderHeight | var headerHeightDp (DrawerBuilderKt) |
+| withHeaderHeight | var headerHeightPx (DrawerBuilderKt) |
+| withHeaderHeight | var headerHeightRes (DrawerBuilderKt) |
+| withHeaderPadding | var headerPadding (DrawerBuilderKt) |
+| withInnerShadow | var innerShadow (DrawerBuilderKt) |
+| withItemAnimator | var itemAnimator (DrawerBuilderKt) |
+| withMultiSelect | var multiSelect (DrawerBuilderKt) |
+| withOnDrawerItemClickListener | fun onItemClick (DrawerBuilderKt) |
+| withOnDrawerItemClickListener | fun onItemClick (DrawerBuilderKt) |
+| withOnDrawerItemLongClickListener | fun onItemLongClick (DrawerBuilderKt) |
+| withOnDrawerItemLongClickListener | fun onItemLongClick (DrawerBuilderKt) |
+| withOnDrawerListener | fun onClosed (DrawerBuilderKt) |
+| withOnDrawerListener | fun onOpened (DrawerBuilderKt) |
+| withOnDrawerListener | fun onSlide (DrawerBuilderKt) |
+| withOnDrawerNavigationListener | fun onNavigation (DrawerBuilderKt) |
+| withPositionBasedStateManagement | var positionBasedStateManagement (DrawerBuilderKt) |
+| withRecyclerView | var recyclerView (DrawerBuilderKt) |
+| withRootView | var rootView (DrawerBuilderKt) |
+| withRootView | var rootViewRes (DrawerBuilderKt) |
+| withSavedInstance | var savedInstance (DrawerBuilderKt) |
+| withScrollToTopAfterClick | var scrollToTopAfterClick (DrawerBuilderKt) |
+| withSelectedItem | var selectedItem (DrawerBuilderKt) |
+| withSelectedItemByPosition | var selectedItemByPosition (DrawerBuilderKt) |
+| withShowDrawerOnFirstLaunch | var showDrawerOnFirstLaunch (DrawerBuilderKt) |
+| withShowDrawerOnFirstLaunch | var showOnFirstLaunch (DrawerBuilderKt) |
+| withShowDrawerUntilDraggedOpened | var showDrawerUntilDraggedOpened (DrawerBuilderKt) |
+| withShowDrawerUntilDraggedOpened | var showUntilDraggedOpened (DrawerBuilderKt) |
+| withSliderBackgroundColor | var sliderBackgroundColor (DrawerBuilderKt) |
+| withSliderBackgroundColorRes | var sliderBackgroundColorRes (DrawerBuilderKt) |
+| withSliderBackgroundDrawable | var sliderBackgroundDrawable (DrawerBuilderKt) |
+| withSliderBackgroundDrawableRes | var sliderBackground (DrawerBuilderKt) |
+| withSliderBackgroundDrawableRes | var sliderBackgroundRes (DrawerBuilderKt) |
+| withStickyFooter | var stickyFooter (DrawerBuilderKt) |
+| withStickyFooter | var stickyFooterRes (DrawerBuilderKt) |
+| withStickyFooterDivider | var stickyFooterDivider (DrawerBuilderKt) |
+| withStickyFooterShadow | var stickyFooterShadow (DrawerBuilderKt) |
+| withStickyHeader | var stickyHeader (DrawerBuilderKt) |
+| withStickyHeader | var stickyHeaderRes (DrawerBuilderKt) |
+| withStickyHeaderShadow | var stickyHeaderShadow (DrawerBuilderKt) |
+| withSystemUIHidden | var systemUIHidden (DrawerBuilderKt) |
+| withToolbar | var toolbar (DrawerBuilderKt) |
+| withTranslucentNavigationBar | var supportTranslucentNavBar (DrawerBuilderKt) |
+| withTranslucentNavigationBar | var translucentNavigationBar (DrawerBuilderKt) |
+| withTranslucentNavigationBarProgrammatically | var translucentNavBar (DrawerBuilderKt) |
+| withTranslucentNavigationBarProgrammatically | var translucentNavigationBarProgrammatically (DrawerBuilderKt) |
+| withTranslucentStatusBar | var translucentStatusBar (DrawerBuilderKt) |
+### ExpandableDrawerItem
+| Original method | Wrapper |
+| --- | --- |
+| withArrowColor | var arrowColor (ExpandableDrawerItemKt) |
+| withArrowColorRes | var arrowColorRes (ExpandableDrawerItemKt) |
+| withArrowRotationAngleEnd | var arrowRotationAngleEnd (ExpandableDrawerItemKt) |
+| withArrowRotationAngleStart | var arrowRotationAngleStart (ExpandableDrawerItemKt) |
+| withArrowRotationAngleStart<br/>withArrowRotationAngleEnd | var arrowRotationAngle (ExpandableDrawerItemKt) |
+### ProfileDrawerItem
+| Original method | Wrapper |
+| --- | --- |
+| withDisabledTextColor | var disabledTextColor (ProfileDrawerItemKt) |
+| withDisabledTextColorRes | var disabledTextColorRes (ProfileDrawerItemKt) |
+| withEmail | var email (ProfileDrawerItemKt) |
+| withEmail | var emailRes (ProfileDrawerItemKt) |
+| withIcon | var icon (ProfileDrawerItemKt) |
+| withIcon | var iconBitmap (ProfileDrawerItemKt) |
+| withIcon | var iconDrawable (ProfileDrawerItemKt) |
+| withIcon | var iconRes (ProfileDrawerItemKt) |
+| withIcon | var iconUri (ProfileDrawerItemKt) |
+| withIcon | var iconUrl (ProfileDrawerItemKt) |
+| withIcon | var iicon (ProfileDrawerItemKt) |
+| withName | var name (ProfileDrawerItemKt) |
+| withName | var nameRes (ProfileDrawerItemKt) |
+| withNameShown<br/>isNameShown | var nameShown (ProfileDrawerItemKt) |
+| withSelectedColor | var selectedColor (ProfileDrawerItemKt) |
+| withSelectedColorRes | var selectedColorRes (ProfileDrawerItemKt) |
+| withSelectedTextColor | var selectedTextColor (ProfileDrawerItemKt) |
+| withSelectedTextColorRes | var selectedTextColorRes (ProfileDrawerItemKt) |
+| withTextColor | var textColor (ProfileDrawerItemKt) |
+| withTextColorRes | var textColorRes (ProfileDrawerItemKt) |
+| withTypeface | var typeface (ProfileDrawerItemKt) |
+### ProfileSettingDrawerItem
+| Original method | Wrapper |
+| --- | --- |
+| withDescription | var description (ProfileSettingDrawerItemKt) |
+| withDescription | var descriptionRes (ProfileSettingDrawerItemKt) |
+| withDescriptionTextColor | var descriptionTextColor (ProfileSettingDrawerItemKt) |
+| withDescriptionTextColor | var descriptionTextColorRes (ProfileSettingDrawerItemKt) |
+| withEmail | var email (ProfileSettingDrawerItemKt) |
+| withIcon | var icon (ProfileSettingDrawerItemKt) |
+| withIcon | var iconBitmap (ProfileSettingDrawerItemKt) |
+| withIcon | var iconDrawable (ProfileSettingDrawerItemKt) |
+| withIcon | var iconRes (ProfileSettingDrawerItemKt) |
+| withIcon | var iconUri (ProfileSettingDrawerItemKt) |
+| withIcon | var iconUrl (ProfileSettingDrawerItemKt) |
+| withIcon | var iicon (ProfileSettingDrawerItemKt) |
+| withIconColor | var iconColor (ProfileSettingDrawerItemKt) |
+| withIconColor | var iconColorRes (ProfileSettingDrawerItemKt) |
+| withIconTinted<br/>isIconTinted | var iconTinted (ProfileSettingDrawerItemKt) |
+| withName | var name (ProfileSettingDrawerItemKt) |
+| withName | var nameRes (ProfileSettingDrawerItemKt) |
+| withSelectedColor | var selectedColor (ProfileSettingDrawerItemKt) |
+| withSelectedColorRes | var selectedColorRes (ProfileSettingDrawerItemKt) |
+| withTextColor | var textColor (ProfileSettingDrawerItemKt) |
+| withTextColorRes | var textColorRes (ProfileSettingDrawerItemKt) |
+| withTypeface | var typeface (ProfileSettingDrawerItemKt) |
+### SectionDrawerItem
+| Original method | Wrapper |
+| --- | --- |
+| withDivider<br/>hasDivider | var divider (SectionDrawerItemKt) |
+| withName | var name (SectionDrawerItemKt) |
+| withName | var nameRes (SectionDrawerItemKt) |
+| withTextColor | var textColor (SectionDrawerItemKt) |
+| withTextColorRes | var textColorRes (SectionDrawerItemKt) |
+| withTypeface | var typeface (SectionDrawerItemKt) |
