@@ -202,6 +202,7 @@ A complete list of which variable or method call in this library wraps the metho
 | withHeaderPadding | var headerPadding (DrawerBuilderKt) |
 | withInnerShadow | var innerShadow (DrawerBuilderKt) |
 | withItemAnimator | var itemAnimator (DrawerBuilderKt) |
+| withKeepStickyItemsVisible | var keepStickyItemsVisible (DrawerBuilderKt) |
 | withMultiSelect | var multiSelect (DrawerBuilderKt) |
 | withOnDrawerItemClickListener | fun onItemClick (DrawerBuilderKt) |
 | withOnDrawerItemClickListener | fun onItemClick (DrawerBuilderKt) |
