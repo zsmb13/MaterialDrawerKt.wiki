@@ -243,6 +243,10 @@ A complete list of which variable or method call in this library wraps the metho
 | withTranslucentNavigationBarProgrammatically | var translucentNavBar (DrawerBuilderKt) |
 | withTranslucentNavigationBarProgrammatically | var translucentNavigationBarProgrammatically (DrawerBuilderKt) |
 | withTranslucentStatusBar | var translucentStatusBar (DrawerBuilderKt) |
+### DrawerImageLoader
+| Original method | Wrapper |
+| --- | --- |
+| init | fun drawerImageLoader (DrawerImageLoaderKt) |
 ### ExpandableDrawerItem
 | Original method | Wrapper |
 | --- | --- |
@@ -251,6 +255,12 @@ A complete list of which variable or method call in this library wraps the metho
 | withArrowRotationAngleEnd | var arrowRotationAngleEnd (ExpandableDrawerItemKt) |
 | withArrowRotationAngleStart | var arrowRotationAngleStart (ExpandableDrawerItemKt) |
 | withArrowRotationAngleStart<br/>withArrowRotationAngleEnd | var arrowRotationAngle (ExpandableDrawerItemKt) |
+### IDrawerImageLoader
+| Original method | Wrapper |
+| --- | --- |
+| cancel | fun cancel (DrawerImageLoaderKt) |
+| placeholder | fun placeholder (DrawerImageLoaderKt) |
+| set | fun set (DrawerImageLoaderKt) |
 ### ProfileDrawerItem
 | Original method | Wrapper |
 | --- | --- |
